@@ -69,7 +69,6 @@ typings/
 .yarn-integrity
 
 # dotenv environment variables file
-.env
 .env.example
 
 # parcel-bundler cache (https://parceljs.org/)
@@ -106,3 +105,4 @@ dist
 /nbproject/private/
 nbproject/project.properties
 nbproject/project.xml
+config.bat
